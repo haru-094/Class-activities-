@@ -1,0 +1,11 @@
+#!/bin/bash
+
+path="$HOME/Documents"
+mkdir -p "$path/assignment_dir"
+dir_name="$path/assignment_dir"
+
+if [[ -d "$dir_name" ]]; then
+	echo "the dir $dir_name is exist"
+else
+	echo "the dir $dir_name not exist"
+fi
